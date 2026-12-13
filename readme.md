@@ -119,6 +119,7 @@ Pack offers are listed in their categories below with the 🎒 tag. The pack als
 - [Clerk](https://clerk.com) - Drop-in authentication and user management. Added to the pack in 2026; see the pack for current terms. 🎒
 - [Stripe](https://stripe.com) - No transaction fees on your first $1,000 of revenue, for when your project starts making money. 🎒
 - [AWS Educate](https://aws.amazon.com/educate) - Free self-paced AWS training, hands-on labs and skill badges, from age 13 with no credit card. It no longer includes guaranteed credits. 🌍
+- [Simafri VPS for Students](https://www.simafri.com/en/free-vps-for-students/) - Free VPS (1 vCPU, 2 GB RAM, 20 GB NVMe, root access) for 10 months, with nightly backups. Your school must partner with Fondation Simafri and confirms your enrollment; places are limited.
 
 ## Domains
 
