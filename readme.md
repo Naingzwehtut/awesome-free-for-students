@@ -198,6 +198,7 @@ No student status needed. Great if you can't get verified yet.
 - [StudyArena](https://studyarena.com/pricing) - Ongoing free plan to compare three blind AI answers to study questions, vote, reveal the models and save history. Free account required; ages 13+ or the higher local minimum, with parental permission for minors.
 - [The Odin Project](https://www.theodinproject.com) - Full-stack web development curriculum, project-based.
 - [Tableau Public](https://tableau.com/blog/tableau-students-free-access-tableau-desktop) - Tableau's student program became a free Public Edition for all learners. It can't be used commercially.
+- [Insurab Fully Funded Checker](https://insurab.com/fully-funded-checker/) - Free tool that scores what a fully funded scholarship actually covers (tuition, stipend, housing, travel) and flags funding gaps before you apply; no student verification needed.
 
 ## Recently ended
 
