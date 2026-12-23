@@ -153,6 +153,7 @@ Pack offers are listed in their categories below with the 🎒 tag. The pack als
 - [Codédex](https://www.codedex.io) - Six months of Codédex Club, beginner-friendly gamified coding. 🎒
 - [Boot.dev](https://www.boot.dev) - Gamified back-end development courses. Added to the pack in 2026; see the pack for current terms. 🎒
 - [Scrimba](https://scrimba.com) - One month of the full interactive course catalogue. 🎒
+- [Nail Excel](https://nailexcel.com/free-excel-course-for-students) - Twelve months of Pro: interactive Excel and accounting courses, workbook projects and timed interview tests, for current students with a recognized school email. 📧 🔁 🌍
 
 ## Productivity and office
 
