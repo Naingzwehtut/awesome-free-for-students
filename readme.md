@@ -185,6 +185,7 @@ These aren't software, but they're free to join and can change your career.
 
 ## Not free, but big discounts
 
+- [Liite](https://liite.co/education) - 60% off yearly Pro and Business plans for link-in-bio pages, small websites, HTML and PDF hosting and short links. For students and educators verified with a school email; approval lasts one year and can be renewed. Monthly plans aren't discounted. 📧 🔁 🌍
 - [Microsoft 365 Personal](https://www.microsoft.com/microsoft-365/college-student-pricing) - 50% off desktop Office apps with Copilot and 1 TB of OneDrive storage. 🪪 🇺🇸
 
 ## Free for everyone
